@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rekap Tabungan</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>📊 Rekap Tabungan 2026</h1>
+
+      <!-- FORM -->
+      <div class="card form">
+        <input type="text" id="nama" placeholder="Nama" />
+        <select id="bulan">
+          <option>April</option>
+          <option>Mei</option>
+          <option>Juni</option>
+          <option>Juli</option>
+          <option>Agustus</option>
+          <option>September</option>
+          <option>Oktober</option>
+          <option>November</option>
+          <option>Desember</option>
+        </select>
+        <input type="number" id="jumlah" placeholder="Jumlah" />
+        <input type="file" id="bukti" accept="image/*" />
+        <button onclick="tambahData()">Tambah</button>
+      </div>
+
+      <!-- TABLE -->
+      <div class="card table-wrapper">
+        <table id="table">
+          <thead>
+            <tr>
+              <th>No</th>
+              <th>Nama</th>
+              <th>April</th>
+              <th>Mei</th>
+              <th>Juni</th>
+              <th>Juli</th>
+              <th>Agustus</th>
+              <th>September</th>
+              <th>Oktober</th>
+              <th>November</th>
+              <th>Desember</th>
+              <th>Total</th>
+              <th>Status</th>
+              <th>Bukti</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

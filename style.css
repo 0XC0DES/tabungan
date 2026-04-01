@@ -1,0 +1,73 @@
+body {
+  font-family: sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+.container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.card {
+  background: #1e293b;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.form input,
+.form select {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+.form button {
+  padding: 10px 15px;
+  background: #38bdf8;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 8px;
+  border: 1px solid #334155;
+  text-align: center;
+}
+
+th {
+  background: #334155;
+}
+
+.status-pending {
+  color: orange;
+}
+
+.status-sukses {
+  color: lightgreen;
+}
+
+img {
+  width: 40px;
+  cursor: pointer;
+  border-radius: 6px;
+}
